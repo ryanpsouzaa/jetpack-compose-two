@@ -12,9 +12,9 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.Aluvery">
         <activity
-            android:name=".MainActivity"
+            android:name=".components.MainActivity"
             android:exported="true"
-            android:label="@string/app_name"
+            android:label="@string/title_activity_main"
             android:theme="@style/Theme.Aluvery">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -23,5 +23,4 @@
             </intent-filter>
         </activity>
     </application>
-
 </manifest>
